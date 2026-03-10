@@ -1,0 +1,30 @@
+1. Apa itu repository (Version Control)?
+2. Jenis jenis Version Control + Buat Akun
+3. Apa itu SSH Key, Fungsi dan Cara kerjanya?
+4. Bagaimana banyak programmer bekerja dalam satu project?
+
+==========================================================================================================
+
+1. Repository (Version Control) adalah tempat penyimpanan project yang mencatat semua perubahan kode dari waktu ke waktu
+Repository biasa digunakan bersama dengan sistem version control seperti Git
+
+2. Jenis jenis version control
+    a. Local Version Control(LVCS) adalah sistem yang menyimpan riwayat perubahan hanya di komputer sendiri
+    perubahan file biasanya disimpan di database lokal dan tidak ada server
+    - Contoh = RCS(Revision Control System)
+    b. Centralized version control system(CVCS) adalah verison control yang menggunakan satu serve pusat untuk
+    menyimpan semua file dan developer bisa mengambil file dari server tersebut
+    - Contoh = Apache Subversion, Peforce
+    c. Distributed Version Control(DVCS) adalah jenis version control dimana setiap developer memiliki salinan lengkap dari repository, termasuk riwayat perubahan
+    - Contoh = Git, Mercurial
+
+3. SSH Key adalah singkatan dari Secure Shell yaitu metode autentikasi yang digunakan untuk menghubungkan komputer ke sever secara aman tanpa menggunakan password.
+   SSH Key ini bekerja dengan pasangan kunci kriptografi yaitu public key dan private key. 
+   - Fungsi SSH key adalah untuk memverifikasi identitas pengguna saat mengakses server atau repository, meningkatkan keamanan karena lebih sulit di hack dibanding password,
+     serta mempermudah keperluan deployment tanpa perlu memasukkan password berkali kali.
+   - Cara kerjanya adalah ketika komputer mencoba terhubung ke server menggunakan protokol SSH, server akan mencocokkan public key yang tersimpan dengan private key yang ada di komputer,
+     dan jika keduanya cocok makaa akan diberikan akses.
+
+4. Banyak Programmer dapat bekerja dalam satu project yaitu dengan menggunakan version control system seperti Git dan bisa menyimpan repository di platform seperti github atau gitlab
+   Alur = Programmer clone -> membuat branch sendiri -> mengerjakan fitur2 sesuai jobdesk -> pull/merge request -> pindahkan ke main branch
+
